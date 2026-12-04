@@ -8,6 +8,9 @@ permalink: /servicios/bodas-fiestas/
 
 menus: services
 
+<p><a href="https://res.cloudinary.com/duuonteo7/image/upload/v1733593289/Informe%20de%20Gesti%C3%B3n%20Institucional%202023/Informe_Gestion_2023.pdf">Descarga aqu&iacute; el Informe de Gesti&oacute;n Institucional 2023</a></p>
+
+
 intro:
   title: Celebra con la naturaleza
   pretitle: Instagram @celebraconlanaturaleza
