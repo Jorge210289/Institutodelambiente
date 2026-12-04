@@ -55,8 +55,7 @@ others:
       content: Eventos para tomar fotos de la naturaleza o de personas con la naturaleza.
 ---
 <p>
-  <a href="https://res.cloudinary.com/duonteo7/image/upload/v1733593289/Informe%20de%20Gestion%20Institucional%202023/Informe_Gestion_2023.pdf" target="_blank">
-    Descargar Informe de Gestión Institucional 2023 (PDF)
+<p><a href="https://res.cloudinary.com/duuonteo7/image/upload/v1733593289/Informe%20de%20Gesti%C3%B3n%20Institucional%202023/Informe_Gestion_2023.pdf">Descarga aqu&iacute; el Informe de Gesti&oacute;n Institucional 2023</a></p>
   </a>
 </p>
 
