@@ -8,9 +8,6 @@ permalink: /servicios/bodas-fiestas/
 
 menus: services
 
-<p><a href="https://res.cloudinary.com/duuonteo7/image/upload/v1733593289/Informe%20de%20Gesti%C3%B3n%20Institucional%202023/Informe_Gestion_2023.pdf">Descarga aqu&iacute; el Informe de Gesti&oacute;n Institucional 2023</a></p>
-
-
 intro:
   title: Celebra con la naturaleza
   pretitle: Instagram @celebraconlanaturaleza
@@ -25,7 +22,7 @@ items:
   - title: Económico
     icon: money
     content: ¿Quieres una boda hermosa en la naturaleza, pero no tienes mucho dinero? No te preocupes, tenemos el plan perfecto para ti. Aunque nuestro campus puede ofrecerte mucho, nuestros precios son moderados y justos.
-
+<p><a href="https://res.cloudinary.com/duuonteo7/image/upload/v1733593289/Informe%20de%20Gesti%C3%B3n%20Institucional%202023/Informe_Gestion_2023.pdf">Descarga aqu&iacute; el Informe de Gesti&oacute;n Institucional 2023</a></p>
 images:
   - title: Titulo 1
     url: https://res.cloudinary.com/duuonteo7/image/upload/v1631626861/Bodas/IMG_3084.jpg
