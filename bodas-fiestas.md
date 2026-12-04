@@ -54,9 +54,12 @@ others:
       icon: camera
       content: Eventos para tomar fotos de la naturaleza o de personas con la naturaleza.
 ---
+
 <p>
-<p><a href="https://res.cloudinary.com/duuonteo7/image/upload/v1733593289/Informe%20de%20Gesti%C3%B3n%20Institucional%202023/Informe_Gestion_2023.pdf">Descarga aqu&iacute; el Informe de Gesti&oacute;n Institucional 2023</a></p>
+  <a href="https://res.cloudinary.com/duonteo7/image/upload/v1733593289/Informe%20de%20Gesti%C3%B3n%20Institucional%202023/Informe_Gestion_2023.pdf" target="_blank" rel="noopener noreferrer">
+    Descarga aquí el Informe de Gestión Institucional 2023
   </a>
 </p>
+
 
 ¿No sería agradable celebrar uno de los mejores días de tu vida dentro de la belleza de nuestra naturaleza? Con nuestro paquete de bodas, ¡puedes hacerlo!
