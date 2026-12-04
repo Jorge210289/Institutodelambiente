@@ -23,6 +23,7 @@ items:
     icon: money
     content: ¿Quieres una boda hermosa en la naturaleza, pero no tienes mucho dinero? No te preocupes, tenemos el plan perfecto para ti. Aunque nuestro campus puede ofrecerte mucho, nuestros precios son moderados y justos.
 
+
 images:
   - title: Titulo 1
     url: https://res.cloudinary.com/duuonteo7/image/upload/v1631626861/Bodas/IMG_3084.jpg
@@ -53,5 +54,10 @@ others:
       icon: camera
       content: Eventos para tomar fotos de la naturaleza o de personas con la naturaleza.
 ---
+<p>
+  <a href="https://res.cloudinary.com/duonteo7/image/upload/v1733593289/Informe%20de%20Gestion%20Institucional%202023/Informe_Gestion_2023.pdf" target="_blank">
+    Descargar Informe de Gestión Institucional 2023 (PDF)
+  </a>
+</p>
 
 ¿No sería agradable celebrar uno de los mejores días de tu vida dentro de la belleza de nuestra naturaleza? Con nuestro paquete de bodas, ¡puedes hacerlo!
